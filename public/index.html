@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>A V Jewellers | Camp, Pune</title>
+<meta name="description" content="A V Jewellers in Camp, Pune. Explore jewellery categories, showroom details and contact the store.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#211a16;--gold:#b18a4a;--cream:#f8f3ea;--line:#e7dccb;--white:#fffdf9}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--ink);font-family:Inter,Arial;background:var(--white)}
+a{text-decoration:none;color:inherit}.nav{position:sticky;top:0;z-index:20;background:rgba(255,253,249,.95);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.navin{max-width:1150px;margin:auto;padding:18px 24px;display:flex;align-items:center;justify-content:space-between}.brand{font:600 27px "Cormorant Garamond",serif;letter-spacing:3px}.links a{margin-left:24px;font-size:14px}
+.hero{min-height:78vh;display:grid;place-items:center;text-align:center;padding:100px 22px;background:linear-gradient(120deg,#f0e3cf,#fffdf9 55%,#e9d6b3)}
+.eyebrow{letter-spacing:3px;text-transform:uppercase;font-size:12px;color:#8b6a3a}.hero h1{font:700 clamp(55px,9vw,100px)/.9 "Cormorant Garamond",serif;letter-spacing:5px;margin:20px 0}.hero p{max-width:650px;margin:0 auto 30px;font-size:18px;color:#65594f}.btn{display:inline-block;background:var(--gold);color:#fff;padding:13px 23px;border-radius:3px;margin:4px;font-weight:600;font-size:14px}.btn.alt{background:transparent;color:#7e5d2c;border:1px solid var(--gold)}
+section{max-width:1150px;margin:auto;padding:85px 24px}.heading{text-align:center;margin-bottom:45px}.heading h2{font:600 48px "Cormorant Garamond",serif;margin:0 0 8px}.heading p{color:#756b61}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}.card{border:1px solid var(--line);background:#fff;padding:0 0 25px;border-radius:8px;overflow:hidden}.card img{width:100%;height:220px;object-fit:cover}.card h3,.card p{margin-left:20px;margin-right:20px}.card h3{font:600 27px "Cormorant Garamond",serif;margin-top:18px;margin-bottom:5px}.card p{font-size:14px;color:#6f655d}
+.about{max-width:none;background:var(--cream)}.aboutin{max-width:850px;margin:auto;text-align:center}.about h2{font:600 48px "Cormorant Garamond",serif}
+.info{display:grid;grid-template-columns:1fr 1fr;gap:24px}.box{border:1px solid var(--line);padding:28px;border-radius:8px;background:#fff}.box h3{font:600 30px "Cormorant Garamond",serif;margin-top:0}.hours{display:grid;grid-template-columns:1fr 1fr;font-size:14px;gap:7px}
+.form{display:grid;gap:12px}.form input,.form textarea{width:100%;padding:13px;border:1px solid var(--line);font:inherit;border-radius:4px}.form textarea{min-height:120px;resize:vertical}.notice{margin-top:12px;color:#6a5e53;font-size:14px}
+footer{background:#241d17;color:#eee;text-align:center;padding:28px}.small{font-size:12px;color:#cfc5bb}
+@media(max-width:800px){.cards{grid-template-columns:1fr 1fr}.info{grid-template-columns:1fr}.links{display:none}}
+@media(max-width:500px){.cards{grid-template-columns:1fr}.hero h1{font-size:56px}.heading h2,.about h2{font-size:39px}}
+</style>
+</head>
+<body>
+<div class="nav"><div class="navin"><div class="brand">A V JEWELLERS</div><div class="links"><a href="#collections">Collections</a><a href="#about">About</a><a href="#visit">Visit</a><a href="#contact">Contact</a></div></div></div>
+
+<header class="hero">
+<div><div class="eyebrow">Camp • Pune • Since 1990</div><h1>A V JEWELLERS</h1><p>Discover jewellery for memorable moments, with a showroom in the heart of Camp, Pune.</p><a class="btn" href="#collections">Explore Collections</a><a class="btn alt" id="heroCall" href="#">Call the Showroom</a></div>
+</header>
+
+<section id="collections"><div class="heading"><h2>Collections</h2><p>Categories publicly associated with the showroom. For current stock and pricing, please enquire directly.</p></div><div class="cards" id="products"></div></section>
+
+<section class="about" id="about"><div class="aboutin"><h2>A Local Jewellery Showroom in Camp</h2><p>Public business listings identify A V Jewellers in Camp, Pune and report an establishment year of 1990. The showroom is listed for jewellery categories including gold, diamond and silver jewellery and bracelets. Product availability and pricing change, so the website uses enquiry-based information rather than inventing prices.</p></div></section>
+
+<section id="visit"><div class="heading"><h2>Visit Us</h2><p>Find the showroom in Camp, Pune.</p></div><div class="info"><div class="box"><h3>Showroom Details</h3><p id="address"></p><p id="phone"></p><p id="email"></p><a class="btn" id="map" target="_blank">Get Directions</a></div><div class="box"><h3>Opening Hours</h3><div class="hours" id="hours"></div></div></div></section>
+
+<section id="contact"><div class="heading"><h2>Send an Enquiry</h2><p>Ask about a design, category or showroom visit.</p></div><div class="info"><div class="box"><h3>Contact the Showroom</h3><p>Phone: <a id="phone2" href="#"></a></p><p>Email: <a id="email2"></a></p><a class="btn" id="wa" target="_blank">WhatsApp</a><a class="btn alt" id="call2">Call</a></div><div class="box"><form class="form" id="form"><input name="name" placeholder="Your name" required><input name="phone" placeholder="Phone number"><input name="email" type="email" placeholder="Email"><input name="product" placeholder="Jewellery/category you're interested in"><textarea name="message" placeholder="Your enquiry" required></textarea><button class="btn" type="submit">Send Enquiry</button><div class="notice" id="result"></div></form></div></div></section>
+
+<footer><div>A V JEWELLERS • CAMP, PUNE</div><div class="small">Website demo built from publicly available business information. Verify all details with the shop before publishing.</div></footer>
+<script>
+async function load(){
+ const b=await fetch("/api/business").then(r=>r.json());
+ document.getElementById("address").textContent="📍 "+b.address;
+ document.getElementById("phone").textContent="📞 "+b.phone;
+ document.getElementById("email").textContent="✉️ "+b.email;
+ document.getElementById("phone2").textContent=b.phone; document.getElementById("phone2").href="tel:"+b.phone.replace(/\s/g,"");
+ document.getElementById("email2").textContent=b.email; document.getElementById("email2").href="mailto:"+b.email;
+ document.getElementById("heroCall").href="tel:"+b.phone.replace(/\s/g,""); document.getElementById("call2").href="tel:"+b.phone.replace(/\s/g,"");
+ document.getElementById("wa").href="https://wa.me/912026340873?text="+encodeURIComponent("Hello A V Jewellers, I have an enquiry.");
+ document.getElementById("map").href="https://www.google.com/maps/search/?api=1&query="+encodeURIComponent(b.mapQuery);
+ for(const [d,h] of Object.entries(b.hours)){const x=document.createElement("div");x.textContent=d;const y=document.createElement("div");y.textContent=h;document.getElementById("hours").append(x,y)}
+ const products=await fetch("/api/products").then(r=>r.json());
+ document.getElementById("products").innerHTML=products.map(p=>`<article class="card"><img src="${p.image}" alt="${p.name}" loading="lazy"><h3>${p.name}</h3><p>${p.description}</p><a class="btn" href="#contact" onclick="document.querySelector('[name=product]').value='${p.name.replace(/'/g,"\\'")}'">Enquire</a></article>`).join("");
+}
+document.getElementById("form").addEventListener("submit",async e=>{
+ e.preventDefault();const result=document.getElementById("result");const data=Object.fromEntries(new FormData(e.target));
+ const r=await fetch("/api/enquiries",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(data)});
+ const j=await r.json();result.textContent=j.message||j.error||"Something went wrong.";if(r.ok)e.target.reset();
+});
+load();
+</script>
+</body></html>
